@@ -1,4 +1,4 @@
-# Continuidad del Negocio — Recuperación ante Desastres Gestionada con AWS Elastic Disaster Recovery (DRS)
+# Recuperación ante Desastres Gestionada con AWS Elastic Disaster Recovery (DRS)
 
 ## Objetivo
 
